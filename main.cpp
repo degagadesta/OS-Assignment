@@ -12,7 +12,7 @@ int main()
     do
     {
         cout << "\n=================================\n";
-        cout << " Operating System Algorithms Menu\n";
+        cout << "Menu\n";
         cout << "=================================\n";
         cout << "1. Paging Technique\n";
         cout << "2. Banker's Algorithm\n";
